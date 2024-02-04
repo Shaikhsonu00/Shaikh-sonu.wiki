@@ -6,7 +6,7 @@ Welcome to the Shaikh-sonu
 2-𝐚𝐩𝐭 𝐮𝐩𝐠𝐫𝐚𝐝𝐞 
 3-𝐩𝐤𝐠 𝐢𝐧𝐬𝐭𝐚𝐥𝐥 𝐩𝐲𝐭𝐡𝐨𝐧 
 4-𝐩𝐤𝐠 𝐢𝐧𝐬𝐭𝐚𝐥𝐥 𝐩𝐲𝐭𝐡𝐨𝐧 2 
-5-𝐩𝐤𝐠 𝐢𝐧𝐬𝐭𝐚𝐥𝐥 𝐠 I𝐢𝐭 
+5-𝐩𝐤𝐠 𝐢𝐧𝐬𝐭𝐚𝐥𝐥 𝐠i𝐭 
 6-𝐆𝐢𝐭 𝐜𝐥𝐨𝐧𝐞 
 -https://github.com/xploitstech/Xteam
 7-𝐥𝐬
